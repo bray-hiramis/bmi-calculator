@@ -7,7 +7,6 @@ A simple, user-friendly **Body Mass Index (BMI)** calculator built with **Java**
 ## 🖼️ Preview
 
 ![BMI Calculator Screenshot](/screenshots/bmi-screenshot.png)  
-*(Add your actual screenshot here later – e.g. upload to repo and update the link)*
 
 Dark-themed interface showing BMI result, category progress bar, and unit selection.
 
