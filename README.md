@@ -29,7 +29,7 @@ Before running the application, make sure you have:
 
 ```bash
 git clone https://github.com/bray-hiramis/bmi-calculator.git
-cd BMI-Calculator
+cd bmi-calculator
 ```
 
 ### 2. Open in Your IDE
